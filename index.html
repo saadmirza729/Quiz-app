@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <div id="quiz-header">
+            <div class="timer">Time Left: <span id="time-left">10</span>s</div>
+        </div>
+
+        <div id="quiz-body">
+            <div id="question">
+                </div>
+            <div id="options-container">
+                </div>
+            <button id="next-btn" onclick="renderQuestion()">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h2>Quiz Completed!</h2>
+            <p id="score-text"></p>
+            <button onclick="location.reload()" class="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
